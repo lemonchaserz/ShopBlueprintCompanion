@@ -3,8 +3,8 @@ Shop Blueprint Companion synchronizes a player's Shop permissions with learned R
 
 ## Requirements
 Requires Mevent's paid Shop plugin, purchased separately. That plugin can be found here:
-[Mevent's Shop - Lone.Design](https://lone.design/product/shop-rust-plugin/)
-[Mevent's Shop - Codefling](https://codefling.com/plugins/shop)
+* [Mevent's Shop - Lone.Design](https://lone.design/product/shop-rust-plugin/)
+* [Mevent's Shop - Codefling](https://codefling.com/plugins/shop)
 
 ## Installation
 1. Install Shop and complete its template setup with /shop.install.
@@ -20,7 +20,7 @@ Requires Mevent's paid Shop plugin, purchased separately. That plugin can be fou
 * /shopbp missing tier1 - lists outstanding recipes for a tier.
 * /shopbp sync  - rechecks direct permissions.
 * /shopbp player <online Steam ID or quoted name> - lets admins check or sync another player.
-* 
+
 ## Configuration
 
 ```json
